@@ -47,7 +47,7 @@ Typst has no document classes; select the setup via `#set` rules and structure.
 
 | Document type | Setup | Structure |
 |---|---|---|
-| Article, essay, apuntes | `#set page(paper: "a4", margin: 2.5cm)` + `#set par(justify: true)` | Single `main.typ`; `= Section` headings |
+| Article, essay, apuntes | `#set page(paper: "us-letter", margin: 2.5cm)` + `#set par(justify: true)` | Single `main.typ`; `= Section` headings |
 | Large article, report, guía | Same + `#set heading(numbering: "1.")` + `#outline()` | `main.typ` skeleton + `#include "sections/intro.typ"` |
 | Thesis (tesis) | Same + `#set document(title: ..., author: ...)` + numbered headings + `#outline()` | `main.typ` + `#include` per chapter |
 | Presentation | Community slides package (`@preview/polylux:<version>` or `@preview/touying:<version>`); check Typst Universe for current version + `#set text(font: "Lato")` (sans-default) | Template file + slide markup |
