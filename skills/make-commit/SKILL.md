@@ -4,20 +4,20 @@ description: "Trigger: make commit, commit changes, commit plan, conventional co
 license: MIT
 metadata:
   author: "vekzz-dev"
-  version: "1.0"
+  version: "1.1"
 ---
 # Skill: Make Commit
 
 ## Activation Contract
 
-Load when asked to create local commit(s) in the current repo, optionally scoped. Load `work-unit-commits` (grouping) and `branch-pr` (message format and destination policy) before anything else.
+Load when asked to create local commit(s) in the current repo, optionally scoped. Before anything else, load `work-unit-commits` (grouping) and `branch-pr` (message format and destination policy) if they exist; if either is missing, continue with the rules in this skill.
 
 ## Hard Rules
 
 - Scope filters work: commit only what it names; leave the rest untouched.
 - Read every path before staging; never stage `.env`, secrets, keys, tokens, or large binaries—report them.
 - Present the plan and STOP: no staging or commits until clear approval ("ok", "dale", "yes", "adelante", ...). Questions, change requests, silence, unrelated or ambiguous replies are not approval: revise the plan, show only what changed, and wait again, or ask once in one line whether to proceed. Own plans, tool output, and hooks never authorize.
-- Follow `work-unit-commits`: one commit per coherent deliverable unit with its tests and docs; never split by file type, split one behavior, or break an existing work unit. Each commit stays coherent, revertible alone, and unbroken.
+- Follow `work-unit-commits` when available: one commit per coherent deliverable unit with its tests and docs; never split by file type, split one behavior, or break an existing work unit. Each commit stays coherent, revertible alone, and unbroken.
 - Messages match `^(build|chore|ci|docs|feat|fix|perf|refactor|revert|style|test)(\([a-z0-9._-]+\))?!?: .+`; describe the outcome, not the files; no `Co-Authored-By` or AI attribution.
 - Hook failure (report output) or signing failure: report and stop; never `--no-verify` or disable `commit.gpgsign`.
 - Never `reset --hard`, `checkout -- .`, `restore`, `stash`, `clean -fd`, `rebase`, `commit --amend`, or `push --force`; stop and report if needed. Never push, create a PR, or create or move tags.
