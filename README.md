@@ -20,6 +20,7 @@ A collection of AI agent skills for [OpenCode](https://github.com/opencode-ai/op
 | [java-springboot-testing](skills/java-springboot-testing/) | Test slices, MockMvcTester, Testcontainers, AssertJ |
 | [latex](skills/latex/) | Compile-safe LaTeX academic documents: articles, theses, essays, guides |
 | [solution-design](skills/solution-design/) | Design docs from idea to implementation: PRD, SDD, DBDD, TDD, ADR — scaled to project risk |
+| [typst](skills/typst/) | Compile-safe Typst academic documents: articles, theses, essays, guides |
 | [ui-components](skills/ui-components/) | Preline UI, HyperUI, Flowbite — component libraries for Thymeleaf + HTMX |
 | [update-readme](skills/update-readme/) | Detect and update outdated README content |
 | [vault-tech-note](skills/vault-tech-note/) | Learning-first tech notes for an Obsidian vault: verified sources, mental models, worked examples |
