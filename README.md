@@ -19,6 +19,7 @@ A collection of AI agent skills for [OpenCode](https://github.com/opencode-ai/op
 | [java-springboot](skills/java-springboot/) | Spring Boot production patterns: DI, REST, security, caching |
 | [java-springboot-testing](skills/java-springboot-testing/) | Test slices, MockMvcTester, Testcontainers, AssertJ |
 | [latex](skills/latex/) | Compile-safe LaTeX academic documents: articles, theses, essays, guides |
+| [make-commit](skills/make-commit/) | Propose a commit plan, wait for approval, then create local Conventional Commits |
 | [solution-design](skills/solution-design/) | Design docs from idea to implementation: PRD, SDD, DBDD, TDD, ADR — scaled to project risk |
 | [typst](skills/typst/) | Compile-safe Typst academic documents: articles, theses, essays, guides |
 | [ui-components](skills/ui-components/) | Preline UI, HyperUI, Flowbite — component libraries for Thymeleaf + HTMX |
